@@ -89,6 +89,11 @@ python src/train.py
 > Note: Training on CPU is not recommended. Use Google Colab with a T4 GPU
 > for best results (~5 minutes training time).
 
+## Model Weights
+Model weights are not included in this repository due to file size.
+To use the app:
+- Run `python src/train.py` to train from scratch (GPU recommended)
+
 ## Key Learnings
 - How BERT uses bidirectional self-attention to understand full sentence context
 - Tokenization with WordPiece — how text becomes `input_ids` and `attention_mask`
